@@ -9,6 +9,7 @@ import Nanuque from "./assets/nanuque.jpeg"
 import Vitoria from "./assets/vitoria.jpeg"
 import MontesClaros from "./assets/montes-claros.jpeg"
 import PortoSeguro from "./assets/porto-seguro.jpeg"
+import PortoSeguro2 from "./assets/ps.jpeg"
 
 function App() {
 
@@ -31,7 +32,7 @@ const handleClose = () => setOpenModal(false)
             setModalState({
               title: "Belo Horizonte",
               subtitle: "Sede Oficial. BH é a única cidade depois de SP e o CLube que tem estúdio para transmissão de exercício ponto a ponto",
-              acts: ["06/02 e 07/02 - Atividades da Regional de Pará de Minas", "08/02 - Inauguração da Cooperativa em Pará de Minas", "24/03 - Curso Básico Presencial"],
+              acts: [],
               image: BeloHorizonte,
               imageWidth: 500
             })
@@ -47,8 +48,8 @@ const handleClose = () => setOpenModal(false)
             setOpenModal(true)
             setModalState({
               title: "Pará de Minas",
-              subtitle: "Sede de Alunos, localizada a 70 km de BH. Acabou de realizar um Curso Básico presencial em 20 de janeiro",
-              acts: ["06/02 e 07/02 - Atividades da Regional", "08/02 - Inauguração da Cooperativa", "21/06 - Curso Básico Presencial"],
+              subtitle: "Sede de Alunos, localizada a 70 km de BH.",
+              acts: [],
               image: ParaDeMinas,
               imageWidth: 600
             })
@@ -81,8 +82,8 @@ const handleClose = () => setOpenModal(false)
             setOpenModal(true)
             setModalState({
               title: "Nanuque",
-              subtitle: "Ponto de Recepção, localizada a 600 km de BH.",
-              acts: ["08/03 - Inauguração do ponto de Encontro", "10/03 - Curso Básico"],
+              subtitle: "Ponto de Encontro, localizada a 600 km de BH.",
+              acts: [],
               image: Nanuque,
               imageWidth: 600
             })
@@ -93,13 +94,13 @@ const handleClose = () => setOpenModal(false)
         <div 
           className="city-icon" 
           data-city="Vitória" 
-          style={{top: "81.5vh", left: "63.3vw"}}
+          style={{top: "81.5vh", left: "62.3vw"}}
           onClick={() => {
             setOpenModal(true)
             setModalState({
               title: "Vitória",
-              subtitle: "Em processo de reabertura depois de 10 anos, localizada a 644 km de BH.",
-              acts: ["03/02 - Palestra de Básico", "17/02 - Exercício de Básico", "07/04 - Curso Básico"],
+              subtitle: "Em processo de abertura de Ponto de Encontro, em breve inauguração, localizada a 644 km de BH.",
+              acts: [],
               image: Vitoria,
               imageWidth: 600
             })
@@ -110,13 +111,13 @@ const handleClose = () => setOpenModal(false)
         <div 
           className="city-icon" 
           data-city="Montes Claros" 
-          style={{top: "22.7vh", left: "35.35vw"}}
+          style={{top: "22.7vh", left: "36.35vw"}}
           onClick={() => {
             setOpenModal(true)
             setModalState({
               title: "Montes Claros",
-              subtitle: "Em processo de abertura de ponto de encontro, localizada a 400 km de BH. Reforma a todo vapor, inauguração em breve! Segunda feira, dia 03/02, receberam autorização para solicitar atividades via Policon, que foi instalado recentemente",
-              acts: ["10/03 - Clarividência eventual"],
+              subtitle: "Ponto de encontro, localizada a 400 km de BH.",
+              acts: [],
               image: MontesClaros,
               imageWidth: 600
             })
@@ -127,15 +128,15 @@ const handleClose = () => setOpenModal(false)
         <div 
           className="city-icon" 
           data-city="Porto Seguro" 
-          style={{top: "18.1vh", left: "73.3vw"}}
+          style={{top: "18.1vh", left: "72.3vw"}}
           onClick={() => {
             setOpenModal(true)
             setModalState({
               title: "Porto Seguro / Eunápolis ",
-              subtitle: "Em fase de conquista, levamos 3 alunos para o 2SC/2024. Período de convivência informal.",
-              acts: ["04/02 - Atividade online"],
-              image: PortoSeguro,
-              imageWidth: 500
+              subtitle: "Em fase de conquista. Período de convivência informal.",
+              acts: [],
+              image: PortoSeguro2,
+              imageWidth: 360
             })
           }} 
         >
