@@ -30,7 +30,7 @@ const handleClose = () => setOpenModal(false)
             setOpenModal(true)
             setModalState({
               title: "Belo Horizonte",
-              subtitle: "Sede Oficial",
+              subtitle: "Sede Oficial. BH é a única cidade depois de SP e o CLube que tem estúdio para transmissão de exercício ponto a ponto",
               acts: ["06/02 e 07/02 - Atividades da Regional de Pará de Minas", "08/02 - Inauguração da Cooperativa em Pará de Minas", "24/03 - Curso Básico Presencial"],
               image: BeloHorizonte,
               imageWidth: 500
