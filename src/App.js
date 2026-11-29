@@ -10,6 +10,7 @@ import Vitoria from "./assets/vitoria.jpeg"
 import MontesClaros from "./assets/montes-claros.jpeg"
 import PortoSeguro from "./assets/porto-seguro.jpeg"
 import PortoSeguro2 from "./assets/ps.jpeg"
+import PortoSeguro3 from "./assets/porto-seguro-3.jpeg"
 
 function App() {
 
@@ -31,8 +32,8 @@ const handleClose = () => setOpenModal(false)
             setOpenModal(true)
             setModalState({
               title: "Belo Horizonte",
-              subtitle: "Sede Oficial. BH é a única cidade depois de SP e o CLube que tem estúdio para transmissão de exercício ponto a ponto",
-              acts: [],
+              subtitle: "Sede Oficial. BH é a única cidade além de SP e do Clube que tem estúdio para transmissão de exercício ponto a ponto.",
+              acts: ["Palestra de BAS telepresencial - 07/12", "Confraternização de Natal - 12/12"],
               image: BeloHorizonte,
               imageWidth: 500
             })
@@ -49,7 +50,7 @@ const handleClose = () => setOpenModal(false)
             setModalState({
               title: "Pará de Minas",
               subtitle: "Sede de Alunos, localizada a 70 km de BH.",
-              acts: [],
+              acts: ["Confraternização de Natal - 12/12", "Curso BAS presencial - 25/01"],
               image: ParaDeMinas,
               imageWidth: 600
             })
@@ -65,7 +66,7 @@ const handleClose = () => setOpenModal(false)
             setOpenModal(true)
             setModalState({
               title: "Pitangui",
-              subtitle: "Localizada a 600 km de BH, 50 km de Pará de Minas. Os alunos frequentam a sede de Pará.",
+              subtitle: "Localizada a 124 km de BH, 50 km de Pará de Minas. Os alunos frequentam a sede de Pará.",
               acts: [],
               image: Pitangui,
               imageWidth: 500
@@ -82,8 +83,8 @@ const handleClose = () => setOpenModal(false)
             setOpenModal(true)
             setModalState({
               title: "Nanuque",
-              subtitle: "Ponto de Encontro, localizada a 600 km de BH.",
-              acts: [],
+              subtitle: "Ponto de Encontro, localizado a 600 km de BH.",
+              acts: ["Confraternização de Natal, junto com os amigos de Porto Seguro - 12/12"],
               image: Nanuque,
               imageWidth: 600
             })
@@ -99,8 +100,8 @@ const handleClose = () => setOpenModal(false)
             setOpenModal(true)
             setModalState({
               title: "Vitória",
-              subtitle: "Em processo de abertura de Ponto de Encontro, em breve inauguração, localizada a 644 km de BH.",
-              acts: [],
+              subtitle: "Ponto de Encontro inaugurado esse ano, localizado a 644 km de BH.",
+              acts: ["Confraternização de Natal - 12/12"],
               image: Vitoria,
               imageWidth: 600
             })
@@ -116,8 +117,8 @@ const handleClose = () => setOpenModal(false)
             setOpenModal(true)
             setModalState({
               title: "Montes Claros",
-              subtitle: "Ponto de encontro, localizada a 400 km de BH.",
-              acts: [],
+              subtitle: "Ponto de encontro, localizado a 400 km de BH.",
+              acts: ["Confraternização de Natal - 12/12"],
               image: MontesClaros,
               imageWidth: 600
             })
@@ -132,11 +133,11 @@ const handleClose = () => setOpenModal(false)
           onClick={() => {
             setOpenModal(true)
             setModalState({
-              title: "Porto Seguro / Eunápolis ",
-              subtitle: "Em fase de conquista. Período de convivência informal.",
-              acts: [],
-              image: PortoSeguro2,
-              imageWidth: 360
+              title: "Porto Seguro",
+              subtitle: "Em fase de conquista. O primeiro curso BAS foi em agosto deste ano com 40 alunos. O segundo foi concluido agora, neste domingo 29/11, com 25 alunos.",
+              acts: ["Confecção de Pirâmides - 07/12"],
+              image: PortoSeguro3,
+              imageWidth: 560
             })
           }} 
         >
